@@ -5,7 +5,7 @@ Este é o meu espaço pessoal: ferramentas que faço para uso próprio, estudos 
 ### Projetos
 
 - **[Controle do ar-condicionado LG](https://github.com/FernandoPorfirio/controle-ar-condicionado):** widget para Windows que usa a API oficial da LG. Feito com Tauri, Rust e TypeScript, com instalador e versões publicadas.
-- **[Body Build HIIT](https://bodybuild.fporfirio.dev/hiit/):** cronômetro visual de treino intervalado para celular. Funciona offline e sem cadastro. Feito com Astro e TypeScript.
+- **[Body Build HIIT](https://bodybuilding.fporfirio.dev/hiit/):** cronômetro visual de treino intervalado para celular. Funciona offline e sem cadastro. Feito com Astro e TypeScript.
 - **[fporfirio.dev](https://fporfirio.dev):** caderno de anotações sobre código, infraestrutura e outros assuntos. Feito com Astro e publicado no Cloudflare Pages.
 
 ### Experiência
